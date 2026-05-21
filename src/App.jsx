@@ -3,6 +3,7 @@ import Navbar from "./layout/Navbar";
 import Hero from "./components/Hero";
 import Banner from "./components/Banner";
 import MainContent from "./components/MainContent";
+import Footer from "./layout/Footer";
 
 const App = () => {
   return (
@@ -11,6 +12,7 @@ const App = () => {
       <Hero/>
       <Banner/>
       <MainContent/>
+      <Footer/>
     </div>
   );
 };

@@ -10,32 +10,32 @@ const Navbar = () => {
     <div className="bg-white">
       <div className="flex justify-between container items-center py-[14px]">
         <div className="logo">
-          <img src={logo} alt="" />
+          <img className="cursor-pointer" src={logo} alt="" />
         </div>
         <div className="nav-menu">
           <ul className="flex gap-13 items-center">
-            <li>Corona Update</li>
-            <li>Politics</li>
-            <li>Business</li>
-            <li>Sports</li>
-            <li>World</li>
-            <li>Travel</li>
-            <li>Podcasts</li>
+            <li className="cursor-pointer">Corona Update</li>
+            <li className="cursor-pointer">Politics</li>
+            <li className="cursor-pointer">Business</li>
+            <li className="cursor-pointer">Sports</li>
+            <li className="cursor-pointer">World</li>
+            <li className="cursor-pointer">Travel</li>
+            <li className="cursor-pointer">Podcasts</li>
             <li>
-              <img src={nextIcon} alt="" />
+              <img className="cursor-pointer" src={nextIcon} alt="" />
             </li>
           </ul>
         </div>
         <div className="user-navigation">
           <ul className="flex gap-10">
             <li>
-              <img src={userIcon} alt="" />
+              <img className="cursor-pointer" src={userIcon} alt="" />
             </li>
             <li>
-              <img src={searchIcon} alt="" />
+              <img className="cursor-pointer" src={searchIcon} alt="" />
             </li>
             <li>
-              <img src={menuIcon} alt="" />
+              <img className="cursor-pointer" src={menuIcon} alt="" />
             </li>
           </ul>
         </div>
