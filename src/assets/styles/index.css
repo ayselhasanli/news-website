@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+body {
+  background-color: #f1f2f3;
+}
+
+.container {
+  width: 95%;
+  max-width: 1366px;
+  margin: 0 auto;
+}
+ .box-shadow{
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+ }
