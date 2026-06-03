@@ -20,7 +20,7 @@ const MainContent = ({ articles }) => {
           <MainContentHeader />
 
           <div className="grid grid-cols-12 gap-10 pt-2 items-stretch">
-            {articles.slice(1, visible).map((data, i) => {
+            {articles.slice(0, visible).map((data, i) => {
               return (
                 <div className="col-span-6">
                   <NewsCard key={i} data={data} />

@@ -9,7 +9,7 @@ import AuthorBio from './AuthorBio';
 import TopicCard from "./TopicCard";
 import news from "../lib/mockData.json";
 
-const DetailsContent = () => {
+const DetailsContent = ({article}) => {
   return (
     <>
       <div className="grid grid-cols-12 container ">
@@ -17,19 +17,7 @@ const DetailsContent = () => {
           <ActionBar />
         </div>
         <div className="col-span-8">
-          Crowds watched solemnly as the body of Rep. John Lewis crossed the
-          Edmund Pettus Bridge one final time, 55 years after the civil rights
-          icon marched for peace and was met with brutality in Selma, Alabama.
-          Body bearers from the U.S. armed forces placed the late Georgia
-          congressman and civil rights icon onto a horse-drawn caisson Sunday at
-          the Brown Chapel African Methodist Episcopal Church. From there, the
-          public were allowed to line up to honor Lewis for about a half-mile to
-          the foot of the bridge. Rep. Terri Sewell, D-Al., thanked Lewis’
-          family during a ceremony at the chapel for sharing the congressman
-          with the public for so many years. “Our nation is better off because
-          of John Robert Lewis,” she remarked. “My life is better, Selma is
-          better, this nation and this world is better because of John Robert
-          Lewis.”
+          {article.description}
           <SectionDivider />
           <ImageCaption />
           The 16-term lawmaker, often called the conscience of Congress, was a

@@ -4,7 +4,7 @@ import heartIcon from "../assets/icons/heart.svg";
 import shareIcon from "../assets/icons/share.svg";
 import saveIcon from "../assets/icons/save.svg";
 
-const Hero = ({ articles }) => {
+const Hero = ({ articles, handleLike, liked }) => {
   if (!articles || articles.length === 0) return null;
   return (
     <>

@@ -4,9 +4,8 @@ import Hero from "../components/Hero";
 import Banner from "../components/Banner";
 import MainContent from "../components/MainContent";
 import Footer from "../layout/Footer";
-import { getAllNews } from "../services/newsService";
 import { useState, useEffect } from "react";
-
+import { getAllNews } from "../services/newsService";
 
 const Home = () => {
   const [articles, setArticles] = useState([]);
@@ -31,8 +30,8 @@ const Home = () => {
     fetchData();
   }, []);
 
-  if (loading) return <p>Yüklənir...</p>;
-  if (error) return <p>Xəta: {error}</p>;
+  if (loading) return <p>Loading...</p>;
+  if (error) return <p>Error: {error}</p>;
   return (
     <div>
       <Hero articles={articles} />
