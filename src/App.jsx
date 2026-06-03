@@ -1,19 +1,22 @@
 import React from "react";
-import Navbar from "./layout/Navbar";
-import Hero from "./components/Hero";
-import Banner from "./components/Banner";
-import MainContent from "./components/MainContent";
 import Footer from "./layout/Footer";
+import Home from "./pages/Home";
+import NewsDetail from "./pages/NewsDetail";
+
+
+import Navbar from "./layout/Navbar";
+import { BrowserRouter, Route, Router, Routes } from "react-router";
 
 const App = () => {
   return (
-    <div>
-      <Navbar/>
-      <Hero/>
-      <Banner/>
-      <MainContent/>
-      <Footer/>
-    </div>
+    <BrowserRouter>
+    <Navbar />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/details" element={<NewsDetail />} />
+      </Routes>
+      <Footer />
+    </BrowserRouter>
   );
 };
 

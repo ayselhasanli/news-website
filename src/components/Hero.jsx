@@ -19,13 +19,13 @@ const Hero = () => {
 
               <ul className="flex gap-5">
                 <li>
-                  <img src={heartIcon} alt="" />
+                  <img className="cursor-pointer" src={heartIcon} alt="" />
                 </li>
                 <li>
-                  <img src={shareIcon} alt="" />
+                  <img className="cursor-pointer" src={shareIcon} alt="" />
                 </li>
                 <li>
-                  <img src={saveIcon} alt="" />
+                  <img className="cursor-pointer" src={saveIcon} alt="" />
                 </li>
               </ul>
             </div>
@@ -47,7 +47,9 @@ const Hero = () => {
                 <span className="text-xs">2 hours ago</span>
               </div>
               <div className="col-span-9">
-                <span className="text-xs text-gray-500">By Lucy Hiddleston | 4min read</span>
+                <span className="text-xs text-gray-500">
+                  By Lucy Hiddleston | 4min read
+                </span>
               </div>
             </div>
           </div>

@@ -37,7 +37,7 @@ const SideBar = () => {
               placeholder="Enter your location"
             />
 
-            <button className="bg-red-800 py-3 px-5 mt-5">
+            <button className="bg-red-800 py-3 px-5 mt-5 cursor-pointer">
               <span className="text-white tracking-[1.6px] text-sm font-medium">
                 SUBMIT
               </span>
