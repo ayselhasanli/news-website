@@ -3,11 +3,11 @@ import star from "../assets/icons/star.svg";
 import data from "../lib/mockData.json";
 import img from "../assets/images/slider-card-1.png";
 
-const EditorsPic = () => {
+const EditorsPic = ({articles}) => {
   const [page, setPage] = useState(0);
   const editorsPicks = data.filter((news) => news.isEditorsPick === true);
   const currentNews =
-    page === 0 ? editorsPicks.slice(0, 2) : editorsPicks.slice(2, 4);
+    page === 0 ? articles.slice(0, 2) : articles.slice(2, 4);
   return (
     <div className="w-full py-8">
       <h2 className="text-lg font-bold flex items-center gap-3">
@@ -15,15 +15,21 @@ const EditorsPic = () => {
       </h2>
 
       <div className="grid grid-cols-12 gap-6 transition-all duration-500 py-5">
-        {currentNews.map((news) => {
+        {currentNews.slice(0,2).map((news) => {
           return (
-            <div className="flex col-span-6 gap-4">
-              <img className="flex-1" src={img} alt="" />
-              <div className="flex-2">
-                <h3 className="font-bold text-sm line-clamp-2">{news.title}</h3>
-                <p className="text-xs text-gray-5pp line-clamp-2 mt-1">
-                  {news.description}
-                </p>
+            <div className=" col-span-6 gap-4">
+              <div className="grid grid-cols-12 gap-4">
+                <div className="col-span-4">
+                  <img src={news.urlToImage} alt="" />
+                </div>
+                <div className="col-span-8">
+                  <h3 className="font-bold text-sm line-clamp-2">
+                    {news.title}
+                  </h3>
+                  <p className="text-xs text-gray-5pp line-clamp-2 mt-1">
+                    {news.description}
+                  </p>
+                </div>
               </div>
             </div>
           );

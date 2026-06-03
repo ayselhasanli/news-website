@@ -4,12 +4,13 @@ import heartIcon from "../assets/icons/heart.svg";
 import shareIcon from "../assets/icons/share.svg";
 import saveIcon from "../assets/icons/save.svg";
 
-const Hero = () => {
+const Hero = ({ articles }) => {
+  if (!articles || articles.length === 0) return null;
   return (
     <>
       <div className="grid grid-cols-12 container py-[32px] ">
         <div className="col-span-6">
-          <img src={heroImg} alt="" />
+          <img src={articles[0].urlToImage} alt="" />
         </div>
         <div className="col-span-1"></div>
         <div className="col-span-5 flex items-center">
